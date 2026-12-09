@@ -11,7 +11,7 @@ class App < Sinatra::Base
       @db.results_as_hash = true
 
       return @db
-    end
+    
 
     get '/' do
       @todos = db.execute('SELECT * FROM todos')
